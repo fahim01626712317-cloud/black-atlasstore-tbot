@@ -1,0 +1,1 @@
+{"description":"Black Atlas 71 Telegram service bot","engines":{"node":">=18"},"main":"bot.js","name":"black-atlas-71-telegram-bot","scripts":{"start":"node bot.js"},"version":"1.0.0"}
